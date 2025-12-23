@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_generator_c/rm_interfaces/msg/detail/judge_system_data__type_support.h

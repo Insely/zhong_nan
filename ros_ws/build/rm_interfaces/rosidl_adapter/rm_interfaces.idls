@@ -1,0 +1,17 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Armor.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Armors.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Target.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/RuneTarget.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Point2d.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/GimbalCmd.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ChassisCmd.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/DebugLight.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/DebugLights.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/DebugArmor.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/DebugArmors.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/DebugRuneAngle.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Measurement.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/JudgeSystemData.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/OperatorCommand.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/SerialReceiveData.idl
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:srv/SetMode.idl

@@ -1,0 +1,55 @@
+[0.013s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description
+[0.020s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.020s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.020s]   CMake.
+[0.020s] 
+[0.020s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.020s]   to tell CMake that the project requires at least <min> but has been updated
+[0.020s]   to work with policies introduced by <max> or earlier.
+[0.020s] 
+[0.020s] [0m
+[0.069s] -- The C compiler identification is GNU 11.4.0
+[0.154s] -- The CXX compiler identification is GNU 11.4.0
+[0.163s] -- Detecting C compiler ABI info
+[0.248s] -- Detecting C compiler ABI info - done
+[0.267s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.267s] -- Detecting C compile features
+[0.267s] -- Detecting C compile features - done
+[0.282s] -- Detecting CXX compiler ABI info
+[0.389s] -- Detecting CXX compiler ABI info - done
+[0.409s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.409s] -- Detecting CXX compile features
+[0.410s] -- Detecting CXX compile features - done
+[0.420s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.572s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.661s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.694s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.792s] -- Added test 'lint_cmake' to check CMake code style
+[0.793s] -- Added test 'xmllint' to check XML markup files
+[0.796s] -- Configuring done (0.8s)
+[0.801s] -- Generating done (0.0s)
+[0.802s] -- Build files have been written to: /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description
+[0.812s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_robot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description
+[0.814s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description -- -j16 -l16
+[0.846s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description -- -j16 -l16
+[0.856s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description
+[0.861s] -- Install configuration: ""
+[0.862s] -- Execute custom install script
+[0.863s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/urdf/rm_gimbal.urdf.xacro
+[0.869s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/urdf/sentry.urdf.xacro
+[0.875s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/package_run_dependencies/rm_robot_description
+[0.882s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/parent_prefix_path/rm_robot_description
+[0.887s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/ament_prefix_path.sh
+[0.894s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/ament_prefix_path.dsv
+[0.900s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/path.sh
+[0.904s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/path.dsv
+[0.910s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.bash
+[0.916s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.sh
+[0.921s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.zsh
+[0.926s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.dsv
+[0.936s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/package.dsv
+[0.942s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/packages/rm_robot_description
+[0.949s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/cmake/rm_robot_descriptionConfig.cmake
+[0.956s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/cmake/rm_robot_descriptionConfig-version.cmake
+[0.964s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/package.xml
+[0.971s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description

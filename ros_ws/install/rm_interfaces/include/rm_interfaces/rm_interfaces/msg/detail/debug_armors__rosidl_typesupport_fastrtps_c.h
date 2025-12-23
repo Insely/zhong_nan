@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_typesupport_fastrtps_c/rm_interfaces/msg/detail/debug_armors__rosidl_typesupport_fastrtps_c.h

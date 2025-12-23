@@ -1,0 +1,103 @@
+[0.011s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_camera_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver
+[0.017s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.017s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.017s]   CMake.
+[0.017s] 
+[0.017s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.017s]   to tell CMake that the project requires at least <min> but has been updated
+[0.017s]   to work with policies introduced by <max> or earlier.
+[0.017s] 
+[0.017s] [0m
+[0.069s] -- The C compiler identification is GNU 11.4.0
+[0.143s] -- The CXX compiler identification is GNU 11.4.0
+[0.153s] -- Detecting C compiler ABI info
+[0.221s] -- Detecting C compiler ABI info - done
+[0.236s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.236s] -- Detecting C compile features
+[0.237s] -- Detecting C compile features - done
+[0.250s] -- Detecting CXX compiler ABI info
+[0.339s] -- Detecting CXX compiler ABI info - done
+[0.360s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.360s] -- Detecting CXX compile features
+[0.361s] -- Detecting CXX compile features - done
+[0.371s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.513s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.580s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.728s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.733s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.745s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.760s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.780s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.839s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.843s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.950s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[0.991s] -- Found FastRTPS: /opt/ros/humble/include
+[1.042s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.052s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.135s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.137s] -- Found Threads: TRUE
+[1.601s] -- Found OpenCV: /usr (found version "4.5.4")
+[1.608s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.630s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/rm_camera_driver` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[1.638s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.639s] -- Configured cppcheck include dirs: /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_camera_driver/include
+[1.639s] -- Configured cppcheck exclude dirs and/or files: 
+[1.640s] -- Added test 'lint_cmake' to check CMake code style
+[1.642s] -- Added test 'xmllint' to check XML markup files
+[1.646s] -- Configuring done (1.6s)
+[1.682s] -- Generating done (0.0s)
+[1.731s] -- Build files have been written to: /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver
+[1.748s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_camera_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver
+[1.751s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver -- -j16 -l16
+[1.792s] [ 62%] [32mBuilding CXX object CMakeFiles/rm_camera_driver_node.dir/rclcpp_components/node_main_rm_camera_driver_node.cpp.o[0m
+[1.792s] [ 62%] [32mBuilding CXX object CMakeFiles/rm_camera_driver.dir/src/hik_camera.cpp.o[0m
+[1.792s] [ 62%] [32mBuilding CXX object CMakeFiles/video_player_node.dir/rclcpp_components/node_main_video_player_node.cpp.o[0m
+[1.793s] [ 62%] [32mBuilding CXX object CMakeFiles/rm_camera_driver.dir/src/recorder.cpp.o[0m
+[1.793s] [ 62%] [32mBuilding CXX object CMakeFiles/rm_camera_driver.dir/src/video_player.cpp.o[0m
+[7.182s] [ 75%] [1m[32mLinking CXX executable rm_camera_driver_node[0m
+[7.707s] [ 75%] Built target rm_camera_driver_node
+[8.916s] [ 87%] [1m[32mLinking CXX executable video_player_node[0m
+[9.615s] [ 87%] Built target video_player_node
+[26.113s] [100%] [1m[32mLinking CXX shared library librm_camera_driver.so[0m
+[27.212s] [100%] Built target rm_camera_driver
+[27.271s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver -- -j16 -l16
+[27.285s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver
+[27.303s] -- Install configuration: ""
+[27.305s] -- Execute custom install script
+[27.307s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/x86_64/libFormatConversion.so
+[27.316s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/x86_64/libMVRender.so
+[27.330s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/x86_64/libMediaProcess.so
+[27.343s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/x86_64/libMvCameraControl.so
+[27.356s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/x86_64/libMvUsb3vTL.so
+[27.373s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/rm_camera_driver/rm_camera_driver_node
+[27.384s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/rm_camera_driver/video_player_node
+[27.398s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/hik/CameraParams.h
+[27.411s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/hik/MvCameraControl.h
+[27.435s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/hik/MvErrorDefine.h
+[27.445s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/hik/MvISPErrorDefine.h
+[27.456s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/hik/PixelType.h
+[27.469s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/rm_camera_driver/hik_camera.hpp
+[27.481s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/include/rm_camera_driver/recorder.hpp
+[27.496s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/library_path.sh
+[27.504s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/library_path.dsv
+[27.522s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/lib/librm_camera_driver.so
+[27.534s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/ament_index/resource_index/package_run_dependencies/rm_camera_driver
+[27.551s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/ament_index/resource_index/parent_prefix_path/rm_camera_driver
+[27.563s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/ament_prefix_path.sh
+[27.575s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/ament_prefix_path.dsv
+[27.588s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/path.sh
+[27.598s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/environment/path.dsv
+[27.621s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/local_setup.bash
+[27.641s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/local_setup.sh
+[27.663s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/local_setup.zsh
+[27.681s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/local_setup.dsv
+[27.692s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/package.dsv
+[27.703s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/ament_index/resource_index/packages/rm_camera_driver
+[27.714s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/ament_index/resource_index/rclcpp_components/rm_camera_driver
+[27.727s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.739s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[27.754s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[27.762s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/cmake/rm_camera_driverConfig.cmake
+[27.775s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/cmake/rm_camera_driverConfig-version.cmake
+[27.787s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_camera_driver/share/rm_camera_driver/package.xml
+[27.812s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver

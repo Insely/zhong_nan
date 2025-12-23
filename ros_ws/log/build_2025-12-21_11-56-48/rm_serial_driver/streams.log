@@ -1,0 +1,117 @@
+[0.027s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_serial_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver
+[0.123s] -- The C compiler identification is GNU 11.4.0
+[0.259s] -- The CXX compiler identification is GNU 11.4.0
+[0.275s] -- Detecting C compiler ABI info
+[0.380s] -- Detecting C compiler ABI info - done
+[0.400s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.401s] -- Detecting C compile features
+[0.401s] -- Detecting C compile features - done
+[0.418s] -- Detecting CXX compiler ABI info
+[0.541s] -- Detecting CXX compiler ABI info - done
+[0.563s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.564s] -- Detecting CXX compile features
+[0.565s] -- Detecting CXX compile features - done
+[0.577s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.775s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.865s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.056s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.063s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.080s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.099s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.125s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.205s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.209s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.343s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.398s] -- Found FastRTPS: /opt/ros/humble/include
+[1.467s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.483s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.591s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.592s] -- Found Threads: TRUE
+[1.969s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.972s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.972s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.162s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.210s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[2.214s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[2.217s] [0mCMake Deprecation Warning at /opt/ros/humble/src/gtest_vendor/CMakeLists.txt:2 (cmake_minimum_required):
+[2.217s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.217s]   CMake.
+[2.217s] 
+[2.217s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.217s]   to tell CMake that the project requires at least <min> but has been updated
+[2.217s]   to work with policies introduced by <max> or earlier.
+[2.217s] 
+[2.217s] [0m
+[2.220s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/rm_serial_driver` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[2.230s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.231s] -- Configured cppcheck include dirs: /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_serial_driver/include
+[2.231s] -- Configured cppcheck exclude dirs and/or files: 
+[2.233s] -- Added test 'lint_cmake' to check CMake code style
+[2.234s] -- Added test 'xmllint' to check XML markup files
+[2.240s] -- Configuring done (2.2s)
+[2.314s] -- Generating done (0.1s)
+[2.405s] -- Build files have been written to: /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver
+[2.431s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_serial_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver
+[2.435s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver -- -j16 -l16
+[2.489s] [ 17%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/protocol/infantry_protocol.cpp.o[0m
+[2.489s] [ 17%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[2.489s] [ 17%] [32mBuilding CXX object CMakeFiles/rm_serial_driver_node.dir/rclcpp_components/node_main_rm_serial_driver_node.cpp.o[0m
+[2.489s] [ 23%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/protocol/sentry_protocol.cpp.o[0m
+[2.490s] [ 29%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/serial_driver_node.cpp.o[0m
+[2.490s] [ 41%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/protocol/default_protocol.cpp.o[0m
+[2.490s] [ 41%] [32mBuilding CXX object CMakeFiles/virtual_serial_node.dir/rclcpp_components/node_main_virtual_serial_node.cpp.o[0m
+[2.490s] [ 47%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/transporter_driver/uart_transporter.cpp.o[0m
+[2.491s] [ 52%] [32mBuilding CXX object CMakeFiles/rm_serial_driver.dir/src/virtual_serial_node.cpp.o[0m
+[2.501s] [ 58%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[5.834s] [ 64%] [1m[32mLinking CXX static library libgtest_main.a[0m
+[5.945s] [ 64%] Built target gtest_main
+[16.147s] [ 70%] [1m[32mLinking CXX executable rm_serial_driver_node[0m
+[16.816s] [ 70%] Built target rm_serial_driver_node
+[19.023s] [ 76%] [1m[32mLinking CXX executable virtual_serial_node[0m
+[19.508s] [ 76%] Built target virtual_serial_node
+[29.362s] [ 82%] [1m[32mLinking CXX static library libgtest.a[0m
+[29.450s] [ 82%] Built target gtest
+[43.658s] [ 88%] [1m[32mLinking CXX shared library librm_serial_driver.so[0m
+[44.091s] [ 88%] Built target rm_serial_driver
+[44.111s] [ 94%] [32mBuilding CXX object CMakeFiles/test_fixed_packet_tool.dir/test/test_fixed_packet_tool.cpp.o[0m
+[48.648s] [100%] [1m[32mLinking CXX executable test_fixed_packet_tool[0m
+[48.858s] [100%] Built target test_fixed_packet_tool
+[48.867s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver -- -j16 -l16
+[48.871s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver
+[48.875s] -- Install configuration: ""
+[48.875s] -- Execute custom install script
+[48.876s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/lib/rm_serial_driver/rm_serial_driver_node
+[48.881s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/lib/rm_serial_driver/virtual_serial_node
+[48.886s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/fixed_packet.hpp
+[48.891s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/fixed_packet_tool.hpp
+[48.895s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/protocol.hpp
+[48.902s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/protocol/default_protocol.hpp
+[48.907s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/protocol/infantry_protocol.hpp
+[48.911s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/protocol/sentry_protocol.hpp
+[48.916s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/protocol_factory.hpp
+[48.921s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/serial_driver_node.hpp
+[48.925s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/transporter_interface.hpp
+[48.931s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/include/rm_serial_driver/uart_transporter.hpp
+[48.936s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/library_path.sh
+[48.940s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/library_path.dsv
+[48.947s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/lib/librm_serial_driver.so
+[48.952s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/ament_index/resource_index/package_run_dependencies/rm_serial_driver
+[48.957s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/ament_index/resource_index/parent_prefix_path/rm_serial_driver
+[48.961s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/ament_prefix_path.sh
+[48.968s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/ament_prefix_path.dsv
+[48.972s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/path.sh
+[48.977s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/environment/path.dsv
+[48.983s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/local_setup.bash
+[48.989s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/local_setup.sh
+[48.994s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/local_setup.zsh
+[49.003s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/local_setup.dsv
+[49.010s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/package.dsv
+[49.015s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/ament_index/resource_index/packages/rm_serial_driver
+[49.023s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/ament_index/resource_index/rclcpp_components/rm_serial_driver
+[49.029s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[49.034s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.040s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[49.047s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/cmake/rm_serial_driverConfig.cmake
+[49.052s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/cmake/rm_serial_driverConfig-version.cmake
+[49.057s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_serial_driver/share/rm_serial_driver/package.xml
+[49.067s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver

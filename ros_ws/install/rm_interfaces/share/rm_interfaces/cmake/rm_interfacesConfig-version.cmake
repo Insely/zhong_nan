@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/ament_cmake_core/rm_interfacesConfig-version.cmake

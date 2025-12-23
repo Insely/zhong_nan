@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver/cmake_install.cmake",
+		"/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver/gtest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

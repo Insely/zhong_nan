@@ -1,0 +1,85 @@
+[0.029s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_auto_aim/armor_solver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver
+[0.122s] -- The C compiler identification is GNU 11.4.0
+[0.236s] -- The CXX compiler identification is GNU 11.4.0
+[0.251s] -- Detecting C compiler ABI info
+[0.349s] -- Detecting C compiler ABI info - done
+[0.370s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.370s] -- Detecting C compile features
+[0.370s] -- Detecting C compile features - done
+[0.389s] -- Detecting CXX compiler ABI info
+[0.508s] -- Detecting CXX compiler ABI info - done
+[0.529s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.529s] -- Detecting CXX compile features
+[0.531s] -- Detecting CXX compile features - done
+[0.545s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.760s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.869s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.096s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.104s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.118s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.140s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.169s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.261s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.266s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.410s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.465s] -- Found FastRTPS: /opt/ros/humble/include
+[1.538s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.552s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.657s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.659s] -- Found Threads: TRUE
+[1.995s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.998s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.999s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.228s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.279s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[2.281s] [0mIn this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/armor_solver` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.[0m
+[2.291s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.291s] -- Configured cppcheck include dirs: /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_auto_aim/armor_solver/include
+[2.291s] -- Configured cppcheck exclude dirs and/or files: 
+[2.293s] -- Added test 'lint_cmake' to check CMake code style
+[2.294s] -- Added test 'xmllint' to check XML markup files
+[2.300s] -- Configuring done (2.3s)
+[2.341s] -- Generating done (0.0s)
+[2.422s] -- Build files have been written to: /home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver
+[2.455s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_auto_aim/armor_solver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver
+[2.457s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver -- -j16 -l16
+[2.546s] [ 16%] [32mBuilding CXX object CMakeFiles/armor_solver.dir/src/armor_solver.cpp.o[0m
+[2.561s] [ 33%] [32mBuilding CXX object CMakeFiles/armor_solver.dir/src/armor_tracker.cpp.o[0m
+[2.561s] [ 50%] [32mBuilding CXX object CMakeFiles/armor_solver_node.dir/rclcpp_components/node_main_armor_solver_node.cpp.o[0m
+[2.563s] [ 66%] [32mBuilding CXX object CMakeFiles/armor_solver.dir/src/armor_solver_node.cpp.o[0m
+[19.919s] [ 83%] [1m[32mLinking CXX executable armor_solver_node[0m
+[20.434s] [ 83%] Built target armor_solver_node
+[49.104s] [100%] [1m[32mLinking CXX shared library libarmor_solver.so[0m
+[49.415s] [100%] Built target armor_solver
+[49.424s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver -- -j16 -l16
+[49.427s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver
+[49.431s] -- Install configuration: ""
+[49.432s] -- Execute custom install script
+[49.432s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/lib/armor_solver/armor_solver_node
+[49.438s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/include/armor_solver/armor_solver.hpp
+[49.443s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/include/armor_solver/armor_solver_node.hpp
+[49.447s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/include/armor_solver/armor_tracker.hpp
+[49.451s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/include/armor_solver/motion_model.hpp
+[49.456s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/library_path.sh
+[49.461s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/library_path.dsv
+[49.464s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/lib/libarmor_solver.so
+[49.468s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/ament_index/resource_index/package_run_dependencies/armor_solver
+[49.474s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/ament_index/resource_index/parent_prefix_path/armor_solver
+[49.477s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.sh
+[49.481s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.dsv
+[49.486s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/path.sh
+[49.490s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/environment/path.dsv
+[49.494s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/local_setup.bash
+[49.498s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/local_setup.sh
+[49.502s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/local_setup.zsh
+[49.508s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/local_setup.dsv
+[49.513s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/package.dsv
+[49.518s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/ament_index/resource_index/packages/armor_solver
+[49.524s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/ament_index/resource_index/rclcpp_components/armor_solver
+[49.528s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/cmake/ament_cmake_export_dependencies-extras.cmake
+[49.532s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.537s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/cmake/ament_cmake_export_libraries-extras.cmake
+[49.542s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig.cmake
+[49.547s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig-version.cmake
+[49.551s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/armor_solver/share/armor_solver/package.xml
+[49.559s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver' returned '0': AMENT_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces:/home/insel/Depend/g2o:/opt/ros/humble LD_LIBRARY_PATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib:/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/armor_solver

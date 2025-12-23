@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_robot_description/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

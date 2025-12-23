@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_camera_driver/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_generator_py/rm_interfaces/_rm_interfaces_s.ep.rosidl_typesupport_c.c

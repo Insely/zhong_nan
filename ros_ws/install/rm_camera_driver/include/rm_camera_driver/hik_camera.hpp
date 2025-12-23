@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_hardware_driver/rm_camera_driver/include/rm_camera_driver/hik_camera.hpp

@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_interfaces/msg/ChassisCmd.msg

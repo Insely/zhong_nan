@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_serial_driver/virtual_serial_node" "TARGETS" "virtual_serial_node" "DESTINATION" "lib/rm_serial_driver")

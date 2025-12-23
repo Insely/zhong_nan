@@ -1,0 +1,17 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/urdf/rm_gimbal.urdf.xacro
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/urdf/sentry.urdf.xacro
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/package_run_dependencies/rm_robot_description
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/parent_prefix_path/rm_robot_description
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/ament_prefix_path.sh
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/ament_prefix_path.dsv
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/path.sh
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/environment/path.dsv
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.bash
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.sh
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.zsh
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/local_setup.dsv
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/package.dsv
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/ament_index/resource_index/packages/rm_robot_description
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/cmake/rm_robot_descriptionConfig.cmake
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/cmake/rm_robot_descriptionConfig-version.cmake
+/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_robot_description/share/rm_robot_description/package.xml

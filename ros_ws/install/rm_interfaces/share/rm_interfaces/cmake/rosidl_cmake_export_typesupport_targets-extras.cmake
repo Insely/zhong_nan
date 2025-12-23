@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_cmake/rosidl_cmake_export_typesupport_targets-extras.cmake

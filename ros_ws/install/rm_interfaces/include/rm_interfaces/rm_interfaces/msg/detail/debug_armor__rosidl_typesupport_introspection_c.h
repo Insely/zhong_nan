@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rosidl_typesupport_introspection_c/rm_interfaces/msg/detail/debug_armor__rosidl_typesupport_introspection_c.h

@@ -1,0 +1,1 @@
+/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_auto_aim/ament_cmake_core/rm_auto_aimConfig-version.cmake

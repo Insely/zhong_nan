@@ -1,0 +1,7 @@
+{
+    "cmake.sourceDirectory": "/home/hero/vision/ros_ws/src/rm_bringup",
+    "files.associations": {
+        "any": "cpp",
+        "chrono": "cpp"
+    }
+}

@@ -1,0 +1,13 @@
+[0.000000] (-) TimerEvent: {}
+[0.000118] (-) JobUnselected: {'identifier': 'armor_detector'}
+[0.000141] (-) JobUnselected: {'identifier': 'armor_solver'}
+[0.000159] (-) JobUnselected: {'identifier': 'rm_auto_aim'}
+[0.000174] (-) JobUnselected: {'identifier': 'rm_bringup'}
+[0.000188] (-) JobUnselected: {'identifier': 'rm_interfaces'}
+[0.000203] (-) JobUnselected: {'identifier': 'rm_robot_description'}
+[0.000217] (-) JobUnselected: {'identifier': 'rm_serial_driver'}
+[0.000230] (-) JobUnselected: {'identifier': 'rm_utils'}
+[0.000247] (rm_camera_driver) JobQueued: {'identifier': 'rm_camera_driver', 'dependencies': OrderedDict([('rm_utils', '/home/insel/Code/zhongnan_rm_vision/install/rm_utils')])}
+[0.000268] (rm_camera_driver) JobStarted: {'identifier': 'rm_camera_driver'}
+[0.010295] (rm_camera_driver) JobEnded: {'identifier': 'rm_camera_driver', 'rc': 1}
+[0.020907] (-) EventReactorShutdown: {}

@@ -1,0 +1,121 @@
+[0.014s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_utils -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils
+[0.024s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.024s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.024s]   CMake.
+[0.024s] 
+[0.024s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.024s]   to tell CMake that the project requires at least <min> but has been updated
+[0.024s]   to work with policies introduced by <max> or earlier.
+[0.024s] 
+[0.024s] [0m
+[0.074s] -- The C compiler identification is GNU 11.4.0
+[0.162s] -- The CXX compiler identification is GNU 11.4.0
+[0.171s] -- Detecting C compiler ABI info
+[0.263s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.281s] -- Detecting C compile features - done
+[0.298s] -- Detecting CXX compiler ABI info
+[0.408s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.427s] -- Detecting CXX compile features - done
+[0.438s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.592s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.675s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.710s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.764s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.769s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.781s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.797s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.820s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.888s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.892s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.011s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.053s] -- Found FastRTPS: /opt/ros/humble/include
+[1.107s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.117s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.201s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.202s] -- Found Threads: TRUE
+[1.275s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.283s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.284s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.311s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4")
+[1.316s] -- Found required Ceres dependency: Eigen version 3.4.0 in /usr/include/eigen3
+[1.323s] -- Found required Ceres dependency: glog
+[1.323s] -- Found required Ceres dependency: gflags
+[1.324s] -- Found Ceres version: 2.0.0 installed in: /usr with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+[1.331s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.428s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.428s] -- Configured cppcheck include dirs: /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_utils/include
+[1.429s] -- Configured cppcheck exclude dirs and/or files: 
+[1.430s] -- Added test 'lint_cmake' to check CMake code style
+[1.432s] -- Added test 'xmllint' to check XML markup files
+[1.434s] -- Configuring done (1.4s)
+[1.458s] -- Generating done (0.0s)
+[1.505s] -- Build files have been written to: /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils
+[1.540s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/insel/Code/zhongnan_rm_vision/ros_ws/src/rm_utils -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils
+[1.542s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils -- -j16 -l16
+[1.586s] [ 33%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/math/trajectory_compensator.cpp.o[0m
+[1.586s] [ 33%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/math/pnp_solver.cpp.o[0m
+[1.587s] [ 33%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/math/utils.cpp.o[0m
+[1.587s] [ 41%] [32mBuilding CXX object CMakeFiles/fytlogger.dir/src/logger/logger_pool.cpp.o[0m
+[1.587s] [ 58%] [32mBuilding CXX object CMakeFiles/fytlogger.dir/src/logger/writer.cpp.o[0m
+[1.587s] [ 58%] [32mBuilding CXX object CMakeFiles/fytlogger.dir/src/logger/logger_impl.cpp.o[0m
+[1.587s] [ 58%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/math/manual_compensator.cpp.o[0m
+[1.588s] [ 66%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/math/extended_kalman_filter.cpp.o[0m
+[1.588s] [ 75%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/url_resolver.cpp.o[0m
+[1.588s] [ 83%] [32mBuilding CXX object CMakeFiles/rm_utils.dir/src/heartbeat.cpp.o[0m
+[3.131s] [ 91%] [1m[32mLinking CXX shared library libfytlogger.so[0m
+[3.264s] [ 91%] Built target fytlogger
+[11.049s] [100%] [1m[32mLinking CXX shared library librm_utils.so[0m
+[11.228s] [100%] Built target rm_utils
+[11.236s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils -- -j16 -l16
+[11.238s] Invoking command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils
+[11.242s] -- Install configuration: ""
+[11.242s] -- Execute custom install script
+[11.243s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/assert.hpp
+[11.247s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/common.hpp
+[11.252s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/heartbeat.hpp
+[11.256s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/README.md
+[11.260s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/exception.hpp
+[11.264s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/impl/global_mutex.hpp
+[11.269s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/impl/logger_impl.hpp
+[11.273s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/impl/writer.hpp
+[11.277s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/log.hpp
+[11.281s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/logger_pool.hpp
+[11.286s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/logger/types.hpp
+[11.291s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/extended_kalman_filter.hpp
+[11.295s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/manual_compensator.hpp
+[11.299s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/particle_filter.hpp
+[11.303s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/pnp_solver.hpp
+[11.309s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/trajectory_compensator.hpp
+[11.315s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/math/utils.hpp
+[11.322s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/include/rm_utils/url_resolver.hpp
+[11.327s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/library_path.sh
+[11.331s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/library_path.dsv
+[11.337s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/ament_index/resource_index/package_run_dependencies/rm_utils
+[11.342s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/ament_index/resource_index/parent_prefix_path/rm_utils
+[11.345s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/ament_prefix_path.sh
+[11.350s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/ament_prefix_path.dsv
+[11.356s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/path.sh
+[11.361s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/environment/path.dsv
+[11.365s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/local_setup.bash
+[11.371s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/local_setup.sh
+[11.375s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/local_setup.zsh
+[11.379s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/local_setup.dsv
+[11.384s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/package.dsv
+[11.389s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/ament_index/resource_index/packages/rm_utils
+[11.394s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/ament_cmake_export_targets-extras.cmake
+[11.398s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/ament_cmake_export_dependencies-extras.cmake
+[11.405s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/rm_utilsConfig.cmake
+[11.410s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/rm_utilsConfig-version.cmake
+[11.414s] -- Symlinking: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/package.xml
+[11.421s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib/librm_utils.so
+[11.422s] -- Set non-toolchain portion of runtime path of "/home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib/librm_utils.so" to ""
+[11.423s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/lib/libfytlogger.so
+[11.423s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/rm_utilsExport.cmake
+[11.423s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/rm_utilsExport-noconfig.cmake
+[11.423s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/fytloggerExport.cmake
+[11.423s] -- Installing: /home/insel/Code/zhongnan_rm_vision/ros_ws/install/rm_utils/share/rm_utils/cmake/fytloggerExport-noconfig.cmake
+[11.426s] Invoked command in '/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_utils

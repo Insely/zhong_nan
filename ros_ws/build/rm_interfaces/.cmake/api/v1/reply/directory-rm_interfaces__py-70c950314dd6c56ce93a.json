@@ -1,0 +1,19 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rm_interfaces__py",
+		"source" : "/home/insel/Code/zhongnan_rm_vision/ros_ws/build/rm_interfaces/rm_interfaces__py"
+	}
+}
