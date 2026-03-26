@@ -42,12 +42,21 @@ def generate_launch_description():
         return os.path.join(get_package_share_directory('rm_bringup'), 'config', 'node_params', '{}_params.yaml'.format(name))
 
     # 图像
+    camera_type = launch_params.get('camera_type', 'hik')
     if launch_params['video_play']: 
         image_node  = ComposableNode(
             package='rm_camera_driver',
             plugin='fyt::camera_driver::VideoPlayerNode',
             name='video_player',
             parameters=[get_params('video_player')],
+            extra_arguments=[{'use_intra_process_comms': True}]
+        )
+    elif camera_type == 'mindvision':
+        image_node  = ComposableNode(
+            package='rm_camera_driver',
+            plugin='fyt::camera_driver::MvCameraNode',
+            name='camera_driver',
+            parameters=[get_params('camera_driver')],
             extra_arguments=[{'use_intra_process_comms': True}]
         )
     else:

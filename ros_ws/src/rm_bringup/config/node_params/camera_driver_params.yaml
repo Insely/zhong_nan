@@ -2,10 +2,10 @@
   ros__parameters:
     camera_info_url: package://rm_bringup/config/camera_info.yaml  # 相机标定文件路径
     exposure_time: 3000        # 曝光时间（微秒）
-    gain: 9.0                  # 增益
+    gain: 9.0                  # 增益（海康为浮点，迈德威视为整数倍）
     resolution_width: 1280     # 分辨率宽度（像素）
     resolution_height: 1024    # 分辨率高度（像素）
     offsetX: 0                 # ROI水平偏移
     offsetY: 0                 # ROI垂直偏移
-    camera_name: "hik"         # 相机名称（海康机器人）
+    camera_name: "hik"         # 相机名称
     recording: false           # 是否录制视频

@@ -17,6 +17,7 @@ ament_auto_find_build_dependencies()
 
 find_package(OpenCV REQUIRED)
 
+# ============ 海康机器人相机驱动 ============
 ament_auto_add_library(${PROJECT_NAME} SHARED
   src/hik_camera.cpp
   src/recorder.cpp
@@ -52,6 +53,30 @@ rclcpp_components_register_node(${PROJECT_NAME}
   PLUGIN fyt::camera_driver::VideoPlayerNode
   EXECUTABLE video_player_node
 )
+
+# ============ 迈德威视相机驱动 ============
+# 查找迈德威视 SDK（需先安装 MVSDK，头文件在 /usr/include，库在 /usr/lib）
+find_library(MVSDK_LIB MVSDK PATHS /usr/lib /lib)
+
+if(MVSDK_LIB)
+  message(STATUS "Found MindVision SDK: ${MVSDK_LIB}")
+
+  ament_auto_add_library(mv_camera_driver SHARED
+    src/mv_camera.cpp
+    src/recorder.cpp
+  )
+
+  target_include_directories(mv_camera_driver PUBLIC include ${OpenCV_INCLUDE_DIRS})
+  target_link_libraries(mv_camera_driver ${MVSDK_LIB})
+
+  rclcpp_components_register_node(mv_camera_driver
+    PLUGIN fyt::camera_driver::MvCameraNode
+    EXECUTABLE mv_camera_driver_node
+  )
+else()
+  message(WARNING "MindVision SDK (libMVSDK.so) not found, skipping mv_camera_driver build. "
+    "Install the MindVision SDK to enable MindVision camera support.")
+endif()
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
