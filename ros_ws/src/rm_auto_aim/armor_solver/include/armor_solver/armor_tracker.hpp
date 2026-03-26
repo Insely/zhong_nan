@@ -37,7 +37,7 @@
 
 namespace fyt::auto_aim {
 
-enum class ArmorsNum { NORMAL_4 = 4, BALANCE_2 = 2, OUTPOST_3 = 3 };
+enum class ArmorsNum { NORMAL_4 = 4, OUTPOST_3 = 3 };
 
 class Tracker {
 public:
@@ -68,11 +68,15 @@ public:
   Eigen::VectorXd measurement;
   Eigen::VectorXd target_state;
 
-  // To store another pair of armors message
+  // 存储另一对装甲板的信息
   double d_za, another_r;
 
-  // To store offset relative to the reference plane
+  // 存储相对于参考平面的偏移
   double d_zc;
+
+  // 前哨站每块装甲板的z偏移（相对于车辆中心zc）
+  double outpost_dz[3];
+  bool outpost_dz_known[3];
 
 private:
   void initEKF(const Armor &a) noexcept;

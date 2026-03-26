@@ -18,7 +18,9 @@
 
 #include "armor_solver/armor_tracker.hpp"
 // std
+#include <algorithm>
 #include <cfloat>
+#include <cmath>
 #include <memory>
 #include <string>
 // ros2
@@ -65,10 +67,7 @@ void Tracker::init(const Armors::SharedPtr &armors_msg) noexcept {
   tracked_id = tracked_armor.number;
   tracker_state = DETECTING;
 
-  if (tracked_armor.type == "large" &&
-      (tracked_id == "3" || tracked_id == "4" || tracked_id == "5")) {
-    tracked_armors_num = ArmorsNum::BALANCE_2;
-  } else if (tracked_id == "outpost") {
+  if (tracked_id == "outpost") {
     tracked_armors_num = ArmorsNum::OUTPOST_3;
   } else {
     tracked_armors_num = ArmorsNum::NORMAL_4;
@@ -106,10 +105,7 @@ void Tracker::update(const Armors::SharedPtr &armors_msg) noexcept {
           yaw_diff = abs(orientationToYaw(armor.pose.orientation) - ekf_prediction(6));
           tracked_armor = armor;
           // Update tracked armor type
-          if (tracked_armor.type == "large" &&
-              (tracked_id == "3" || tracked_id == "4" || tracked_id == "5")) {
-            tracked_armors_num = ArmorsNum::BALANCE_2;
-          } else if (tracked_id == "outpost") {
+          if (tracked_id == "outpost") {
             tracked_armors_num = ArmorsNum::OUTPOST_3;
           } else {
             tracked_armors_num = ArmorsNum::NORMAL_4;
@@ -191,13 +187,22 @@ void Tracker::initEKF(const Armor &a) noexcept {
   last_yaw_ = 0;
   double yaw = orientationToYaw(a.pose.orientation);
 
-  // Set initial position at 0.2m behind the target
+  // 在目标后方设定初始位置
   target_state = Eigen::VectorXd::Zero(X_N);
-  double r = 0.26;
+  double r = (a.number == "outpost") ? 0.275 : 0.26;
   double xc = xa + r * cos(yaw);
   double yc = ya + r * sin(yaw);
   double zc = za;
-  d_za = 0, d_zc = 0, another_r = r;
+  d_zc = 0;
+  another_r = r;
+  d_za = 0;
+  // 初始化前哨站每块装甲板的z偏移：板0为参考板（已知），其余未知
+  outpost_dz[0] = 0;
+  outpost_dz[1] = 0;
+  outpost_dz[2] = 0;
+  outpost_dz_known[0] = true;
+  outpost_dz_known[1] = false;
+  outpost_dz_known[2] = false;
   target_state << xc, 0, yc, 0, zc, 0, yaw, 0, r, d_zc;
 
   ekf->setState(target_state);
@@ -208,13 +213,44 @@ void Tracker::handleArmorJump(const Armor &current_armor) noexcept {
   double yaw = orientationToYaw(current_armor.pose.orientation);
 
   if (abs(yaw - last_yaw) > 0.4) {
-    // Armor angle also jumped, take this case as target spinning
+    // 装甲板角度也发生了跳变，判定为目标旋转
     target_state(6) = yaw;
-    // Only 4 armors has 2 radius and height
+    // 仅4装甲板车型有双半径和双高度
     if (tracked_armors_num == ArmorsNum::NORMAL_4) {
       d_za = target_state(4) + target_state(9) - current_armor.pose.position.z;
       std::swap(target_state(8), another_r);
       d_zc = d_zc == 0 ? -d_za : 0;
+      target_state(9) = d_zc;
+    } else if (tracked_armors_num == ArmorsNum::OUTPOST_3) {
+      // 前哨站：通过观测标定每块装甲板的z偏移
+      // 数组不变量：index 0 = 当前板，index 1 = 下一块板(+120°)，
+      //              index 2 = 上一块板(+240° / -120°)
+      // 每次跳板通过旋转数组维持该不变量
+      double yaw_diff = yaw - last_yaw;
+      while (yaw_diff > M_PI) yaw_diff -= 2 * M_PI;
+      while (yaw_diff < -M_PI) yaw_diff += 2 * M_PI;
+      int n_steps = static_cast<int>(std::round(yaw_diff / (2.0 * M_PI / 3.0)));
+      if (n_steps != 0) {
+        int shift = ((n_steps % 3) + 3) % 3;
+        std::rotate(outpost_dz, outpost_dz + shift, outpost_dz + 3);
+        std::rotate(outpost_dz_known, outpost_dz_known + shift, outpost_dz_known + 3);
+      }
+      // 直接观测当前板（index 0）
+      outpost_dz[0] = current_armor.pose.position.z - target_state(4);
+      outpost_dz_known[0] = true;
+      // 仅当两块已知板高度差约204mm时才推算第三块板
+      // 此时它们必为最低和最高板，中间板 = 均值
+      // 高度差约102mm时存在歧义，等待直接观测
+      if (outpost_dz_known[2] && !outpost_dz_known[1] &&
+          std::abs(outpost_dz[0] - outpost_dz[2]) > 0.15) {
+        outpost_dz[1] = (outpost_dz[0] + outpost_dz[2]) / 2.0;
+        outpost_dz_known[1] = true;
+      } else if (outpost_dz_known[1] && !outpost_dz_known[2] &&
+                 std::abs(outpost_dz[0] - outpost_dz[1]) > 0.15) {
+        outpost_dz[2] = (outpost_dz[0] + outpost_dz[1]) / 2.0;
+        outpost_dz_known[2] = true;
+      }
+      d_zc = outpost_dz[0];
       target_state(9) = d_zc;
     }
     FYT_DEBUG("armor_solver", "Armor Jump!");
@@ -225,9 +261,7 @@ void Tracker::handleArmorJump(const Armor &current_armor) noexcept {
   Eigen::Vector3d infer_p = getArmorPositionFromState(target_state);
 
   if ((current_p - infer_p).norm() > max_match_distance_) {
-    // If the distance between the current armor and the inferred armor is too
-    // large, the state is wrong, reset center position and velocity in the
-    // state
+    // 当前装甲板和推断位置距离过大，状态错误，重置中心位置和速度
     d_zc = 0;
     double r = target_state(8);
     target_state(0) = p.x + r * cos(yaw);  // xc
@@ -237,6 +271,15 @@ void Tracker::handleArmorJump(const Armor &current_armor) noexcept {
     target_state(4) = p.z;                 // zc
     target_state(5) = 0;                   // vzc
     target_state(9) = d_zc;                // d_zc
+    // 重置前哨站每块板的z偏移（旧值基于旧的zc，已失效）
+    if (tracked_armors_num == ArmorsNum::OUTPOST_3) {
+      outpost_dz[0] = 0;
+      outpost_dz[1] = 0;
+      outpost_dz[2] = 0;
+      outpost_dz_known[0] = true;
+      outpost_dz_known[1] = false;
+      outpost_dz_known[2] = false;
+    }
     FYT_WARN("armor_solver", "State wrong!");
   }
 

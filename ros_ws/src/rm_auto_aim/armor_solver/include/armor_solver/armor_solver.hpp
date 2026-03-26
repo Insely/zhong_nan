@@ -18,6 +18,7 @@
 #define ARMOR_SOLVER_SOLVER_HPP_
 
 // std
+#include <array>
 #include <memory>
 // ros2
 #include <tf2_ros/buffer.h>
@@ -52,17 +53,18 @@ public:
   std::vector<std::pair<double, double>> getTrajectory() const noexcept; 
 
 private:
-  // Get the armor positions from the target robot
+  // 获取目标车辆各装甲板位置
   std::vector<Eigen::Vector3d> getArmorPositions(const Eigen::Vector3d &target_center,
                                                  const double yaw,
                                                  const double r1,
                                                  const double r2,
                                                  const double d_zc,
                                                  const double d_za,
-                                                 const size_t armors_num) const noexcept;
+                                                 const size_t armors_num,
+                                                 const std::array<double, 3> &outpost_dz = {0, 0, 0}) const noexcept;
 
-  // Select the best armor to shoot
-  // Return: selected idx in {0, 1, ..., armors_num - 1}
+  // 选择最佳射击装甲板
+  // 返回值：选中的索引 {0, 1, ..., armors_num - 1}
   int selectBestArmor(const std::vector<Eigen::Vector3d> &armor_positions,
                       const Eigen::Vector3d &target_center,
                       const double target_yaw,

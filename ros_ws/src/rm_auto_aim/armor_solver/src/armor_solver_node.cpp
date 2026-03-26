@@ -327,6 +327,10 @@ void ArmorSolverNode::armorsCallback(const rm_interfaces::msg::Armors::SharedPtr
       target_msg.radius_2 = tracker_->another_r;
       target_msg.d_zc = state(9);
       target_msg.d_za = tracker_->d_za;
+      // 填充前哨站每块装甲板的z偏移
+      for (int i = 0; i < 3; i++) {
+        target_msg.outpost_dz[i] = tracker_->outpost_dz[i];
+      }
     }
   }
 

@@ -16,6 +16,7 @@
 
 #include "armor_solver/armor_solver.hpp"
 // std
+#include <array>
 #include <cmath>
 #include <cstddef>
 #include <stdexcept>
@@ -101,8 +102,9 @@ rm_interfaces::msg::GimbalCmd Solver::solve(const rm_interfaces::msg::Target &ta
   target_yaw += dt * target.v_yaw;
 
   // Choose the best armor to shoot
+  std::array<double, 3> outpost_dz = {target.outpost_dz[0], target.outpost_dz[1], target.outpost_dz[2]};
   std::vector<Eigen::Vector3d> armor_positions = getArmorPositions(
-    target_position, target_yaw, target.radius_1, target.radius_2, target.d_zc, target.d_za, target.armors_num);
+    target_position, target_yaw, target.radius_1, target.radius_2, target.d_zc, target.d_za, target.armors_num, outpost_dz);
   int idx =
     selectBestArmor(armor_positions, target_position, target_yaw, target.v_yaw, target.armors_num);
   auto chosen_armor_position = armor_positions.at(idx);
@@ -145,7 +147,8 @@ rm_interfaces::msg::GimbalCmd Solver::solve(const rm_interfaces::msg::Target &ta
                                             target.radius_2,
                                             target.d_zc,
                                             target.d_za,
-                                            target.armors_num);
+                                            target.armors_num,
+                                            outpost_dz);
         chosen_armor_position = armor_positions.at(idx);
         gimbal_cmd.distance = chosen_armor_position.norm();
         if (chosen_armor_position.norm() < 0.1) {
@@ -216,9 +219,10 @@ std::vector<Eigen::Vector3d> Solver::getArmorPositions(const Eigen::Vector3d &ta
                                                        const double r2,
                                                        const double d_zc,
                                                        const double d_za,
-                                                       const size_t armors_num) const noexcept {
+                                                       const size_t armors_num,
+                                                       const std::array<double, 3> &outpost_dz) const noexcept {
   auto armor_positions = std::vector<Eigen::Vector3d>(armors_num, Eigen::Vector3d::Zero());
-  // Calculate the position of each armor
+  // 计算每块装甲板的位置
   bool is_current_pair = true;
   double r = 0., target_dz = 0.;
   for (size_t i = 0; i < armors_num; i++) {
@@ -227,6 +231,10 @@ std::vector<Eigen::Vector3d> Solver::getArmorPositions(const Eigen::Vector3d &ta
       r = is_current_pair ? r1 : r2;
       target_dz = d_zc + (is_current_pair ? 0 : d_za);
       is_current_pair = !is_current_pair;
+    } else if (armors_num == 3) {
+      // 前哨站：固定半径275mm，使用标定的每块板z偏移
+      r = 0.275;
+      target_dz = outpost_dz[i];
     } else {
       r = r1;
       target_dz = d_zc;
