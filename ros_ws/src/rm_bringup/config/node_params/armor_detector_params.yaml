@@ -1,23 +1,23 @@
 /**:
   ros__parameters:
-    debug: true
-    target_frame: odom
-    detect_color: 0
-    binary_thres: 70
+    debug: true                          # 是否开启调试模式
+    target_frame: odom                   # 目标坐标系
+    detect_color: 0                      # 检测颜色 (0: 红色, 1: 蓝色)
+    binary_thres: 70                     # 二值化阈值
 
-    use_pca: true # 使用PCA算法矫正灯条的角点
-    use_ba: true # 使用BA优化算法求解装甲板的Yaw角 
+    use_pca: true                        # 使用PCA算法矫正灯条的角点
+    use_ba: true                         # 使用BA优化算法求解装甲板的Yaw角
 
-    light.min_ratio: 0.0001
-    light.max_ratio: 1.0
-    light.max_angle: 40.0
-    light.color_diff_thresh: 20
-    armor.min_light_ratio: 0.8
-    armor.min_small_center_distance: 0.8
-    armor.max_small_center_distance: 3.5
-    armor.min_large_center_distance: 3.5
-    armor.max_large_center_distance: 8.0
-    armor.max_angle: 35.0
+    light.min_ratio: 0.0001              # 灯条最小长宽比
+    light.max_ratio: 1.0                 # 灯条最大长宽比
+    light.max_angle: 40.0                # 灯条最大倾斜角度（度）
+    light.color_diff_thresh: 20          # 灯条颜色差异阈值
+    armor.min_light_ratio: 0.8           # 装甲板两灯条最小长度比
+    armor.min_small_center_distance: 0.8 # 小装甲板灯条中心最小距离比
+    armor.max_small_center_distance: 3.5 # 小装甲板灯条中心最大距离比
+    armor.min_large_center_distance: 3.5 # 大装甲板灯条中心最小距离比
+    armor.max_large_center_distance: 8.0 # 大装甲板灯条中心最大距离比
+    armor.max_angle: 35.0                # 装甲板最大倾斜角度（度）
 
-    classifier_threshold: 0.7
-    ignore_classes: ["negative"]
+    classifier_threshold: 0.7            # 数字分类器置信度阈值
+    ignore_classes: ["negative"]          # 忽略的分类类别

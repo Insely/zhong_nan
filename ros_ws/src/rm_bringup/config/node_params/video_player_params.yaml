@@ -1,8 +1,8 @@
 /**:
   ros__parameters:
-    camera_info_url: package://rm_bringup/config/camera_info.yaml
-    path: "/home/hero/vision/autoaim.avi"
-    frame_rate: 10
-    start_frame: 0
-    frame_id: "camera_optical_frame"
-    keep_looping: true              #是否循环播放
+    camera_info_url: package://rm_bringup/config/camera_info.yaml  # 相机标定文件路径
+    path: "/home/hero/vision/autoaim.avi"  # 视频文件路径
+    frame_rate: 10                 # 播放帧率
+    start_frame: 0                 # 起始帧编号
+    frame_id: "camera_optical_frame"  # 帧坐标系ID
+    keep_looping: true             # 是否循环播放

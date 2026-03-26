@@ -1,10 +1,10 @@
 /**:
   ros__parameters:
-    debug: true
-    requests_limit: 5 
-    detect_r_tag: true # 是否使用传统方法识别R标
-    min_lightness: 100 # 二值化亮度阈值 (R标识别)
+    debug: true                   # 是否开启调试模式
+    requests_limit: 5             # 最大请求次数限制
+    detect_r_tag: true            # 是否使用传统方法识别R标
+    min_lightness: 100            # 二值化亮度阈值（用于R标识别）
     detector:
-      model: "package://rune_detector/model/yolox_rune_3.6m.onnx" # GPU模式下请用xml文件
-      device_type: "CPU"
+      model: "package://rune_detector/model/yolox_rune_3.6m.onnx"  # 能量机关检测模型路径（GPU模式请用xml文件）
+      device_type: "CPU"          # 推理设备类型（"CPU" 或 "GPU"）
 

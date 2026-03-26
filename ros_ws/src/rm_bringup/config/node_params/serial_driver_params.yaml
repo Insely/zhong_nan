@@ -1,8 +1,8 @@
 /**:
   ros__parameters:
-    target_frame: odom
-    timestamp_offset: 0.006
-    port_name: "/dev/ttyACM0"
-    protocol: "infantry"
-    enable_data_print: false  # 改为true将会打印从串口读出来的16进制数据
+    target_frame: odom              # 目标坐标系
+    timestamp_offset: 0.006         # 时间戳偏移补偿（秒）
+    port_name: "/dev/ttyACM0"       # 串口设备名
+    protocol: "infantry"            # 通信协议（infantry: 步兵）
+    enable_data_print: false        # 是否打印串口收到的16进制原始数据
 

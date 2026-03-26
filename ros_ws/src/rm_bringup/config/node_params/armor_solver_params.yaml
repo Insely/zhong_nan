@@ -1,39 +1,39 @@
 /**:
   ros__parameters:
-    debug: true
-    target_frame: odom
-    max_armor_distance: 10.0
+    debug: true                     # 是否开启调试模式
+    target_frame: odom              # 目标坐标系
+    max_armor_distance: 10.0        # 最大装甲板距离（米），超过此距离不跟踪
 
-    ekf:
-      sigma2_q_x: 1.6
-      sigma2_q_y: 1.6
-      sigma2_q_z: 1.6
-      sigma2_q_yaw: 3.5
-      sigma2_q_r: 80.0
+    ekf:                            # 扩展卡尔曼滤波参数
+      sigma2_q_x: 1.6               # 过程噪声 - x方向位置
+      sigma2_q_y: 1.6               # 过程噪声 - y方向位置
+      sigma2_q_z: 1.6               # 过程噪声 - z方向位置
+      sigma2_q_yaw: 3.5             # 过程噪声 - yaw角
+      sigma2_q_r: 80.0              # 过程噪声 - 半径r
 
-      r_x: 2e-4
-      r_y: 2e-4
-      r_z: 1e-3
-      r_yaw: 5e-3
+      r_x: 2e-4                     # 观测噪声 - x方向
+      r_y: 2e-4                     # 观测噪声 - y方向
+      r_z: 1e-3                     # 观测噪声 - z方向
+      r_yaw: 5e-3                   # 观测噪声 - yaw角
 
-    tracker:
-      max_match_distance: 0.5
-      max_match_yaw_diff: 1.0
+    tracker:                        # 目标跟踪器参数
+      max_match_distance: 0.5       # 最大匹配距离（米），超过则认为不匹配
+      max_match_yaw_diff: 1.0       # 最大匹配yaw差值（弧度）
 
-      tracking_thres: 2
-      lost_time_thres: 1.0
+      tracking_thres: 2             # 连续检测到多少帧后开始跟踪
+      lost_time_thres: 1.0          # 丢失目标多少秒后重置跟踪器
     
-    solver:
-      prediction_delay: 0.01
-      controller_delay: 0.06
-      max_tracking_v_yaw: 60.0 #转速(rad/s)大于这个值时瞄准机器人中心 
-      side_angle: 15.0 
-      bullet_speed: 23.5
-      compenstator_type: "ideal"
-      gravity: 9.8
-      resistance: 0.092
-      iteration_times: 20 # 补偿的迭代次数
-      # ["距离下限, 距离上限, 高度下限, 高度下限, pitch轴补偿值"]
+    solver:                         # 解算器参数
+      prediction_delay: 0.01        # 预测延迟补偿（秒）
+      controller_delay: 0.06        # 控制器延迟补偿（秒）
+      max_tracking_v_yaw: 60.0      # 转速(rad/s)大于此值时瞄准机器人中心
+      side_angle: 15.0              # 侧面角度阈值（度）
+      bullet_speed: 23.5            # 弹速（米/秒）
+      compenstator_type: "ideal"    # 弹道补偿类型 ("ideal": 理想模型, "resistance": 空气阻力模型)
+      gravity: 9.8                  # 重力加速度（米/秒²）
+      resistance: 0.092             # 空气阻力系数
+      iteration_times: 20           # 弹道补偿的迭代次数
+      # pitch轴手动补偿表 ["距离下限 距离上限 高度下限 高度上限 pitch补偿值(度)"]
       pitch_offset: [
         "5.0 6.0 -1.0 0.4 0.0",
         "5.0 6.0  0.4 0.8 0.0",

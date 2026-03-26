@@ -1,6 +1,6 @@
 /**:
   ros__parameters:
-    roll: 0.0
-    pitch: 0.0
-    yaw: 180.0
-    vision_mode: 0
+    roll: 0.0           # 云台roll角（度）
+    pitch: 0.0          # 云台pitch角（度）
+    yaw: 180.0          # 云台yaw角（度）
+    vision_mode: 0      # 视觉模式 (0: 自瞄, 1: 打符)

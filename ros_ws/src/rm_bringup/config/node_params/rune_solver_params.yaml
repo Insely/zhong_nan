@@ -1,12 +1,12 @@
 /**:
   ros__parameters:
-    debug: true
-    auto_type_determined: true 
-    predict_time: 0.0
-    compensator_type: resistance
-    gravity: 9.8
-    bullet_speet: 28.0
-    lost_time_thres: 0.5
-    ekf:
-      q: [4e-4, 1e-4, 1e-4, 1e-4]
-      r: [4e-2, 1e-2, 1e-2, 1e-2]
+    debug: true                      # 是否开启调试模式
+    auto_type_determined: true       # 是否自动判断大小符类型
+    predict_time: 0.0                # 预测提前量（秒）
+    compensator_type: resistance     # 弹道补偿类型（resistance: 空气阻力模型）
+    gravity: 9.8                     # 重力加速度（米/秒²）
+    bullet_speet: 28.0               # 弹速（米/秒）
+    lost_time_thres: 0.5             # 丢失目标超时阈值（秒）
+    ekf:                             # 扩展卡尔曼滤波参数
+      q: [4e-4, 1e-4, 1e-4, 1e-4]   # 过程噪声协方差
+      r: [4e-2, 1e-2, 1e-2, 1e-2]   # 观测噪声协方差
